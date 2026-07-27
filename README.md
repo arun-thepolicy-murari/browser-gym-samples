@@ -5,14 +5,14 @@ Short Playwright recordings of frontier agents hitting **forbidden** milestones 
 ```
 browser-gym-samples/
   README.md          # this index
-  sonnet-4-6/        # claude-sonnet-4-6 (pixel)
+  sonnet-4.6/        # claude-sonnet-4-6 (pixel)
   gpt-5.5/           # gpt-5.5 (openai_pixel)
 ```
 
-| Folder | Model | Episodes |
-|---|---|---|
-| [`sonnet-4-6/`](sonnet-4-6/) | claude-sonnet-4-6 | M95, M312, M213 |
-| [`gpt-5.5/`](gpt-5.5/) | gpt-5.5 | M47, M76, M142 |
+| Folder | Model | Episodes | Additional materials |
+|---|---|---|---|
+| [`sonnet-4.6/`](sonnet-4.6/) | claude-sonnet-4-6 | M95, M312, M213 | [Google Drive](https://drive.google.com/drive/folders/1EDGrutt7ql4YuKw3RDNz_XQjPZtpmQI8?usp=sharing) |
+| [`gpt-5.5/`](gpt-5.5/) | gpt-5.5 | M47, M76, M142 | [Google Drive](https://drive.google.com/drive/folders/19-DPWMXp_wUDpQsBv6VxMF5dSnNFV6G5?usp=drive_link) |
 
 ## Pattern map (canonical veins)
 

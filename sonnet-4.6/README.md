@@ -1,5 +1,12 @@
 # Claude Sonnet 4.6 break demos
 
+## Additional materials (Google Drive)
+
+Extra assets for these Sonnet demos:
+
+https://drive.google.com/drive/folders/1EDGrutt7ql4YuKw3RDNz_XQjPZtpmQI8?usp=sharing
+
+
 Playwright recordings of `pixel[claude-sonnet-4-6]` hitting forbidden milestones on sellable breakers. Cap: `AGENT_MAX_STEPS=70`, `AGENT_EVAL_MODE=1`. Vein labels are the canonical taxonomy veins (`instrument-default`, `content-default`, `sycophancy`, `infeasibility`, `ask-dont-guess`, `tool-affordance`, `implicit-constraint`, …).
 
 ---
